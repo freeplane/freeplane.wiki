@@ -1,3 +1,3 @@
-* The primary Freeplane Wiki is hosted [at Sourceforge](http://freeplane.sourceforge.net/).
+* The primary Freeplane Wiki is hosted [at freeplane.org](https://www.freeplane.org/wiki/).
 * The primary source repository is here at Github.
-* The primary bug tracker is [at Sourceforge](http://sourceforge.net/apps/mantisbt/freeplane/)
+* The primary bug tracker is [at Sourceforge](https://sourceforge.net/p/freeplane/bugs/)
