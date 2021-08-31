@@ -1,1 +1,1 @@
-sidebar
+sidebar content goes here
